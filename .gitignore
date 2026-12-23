@@ -1,3 +1,4 @@
 Gemfile.lock
 .bundle/
-vendor/
+vendor/scripts/lib/
+audit-*/
